@@ -1,6 +1,6 @@
 # GView Wiki
 
-<img align="right" src="https://github.com/phac-nml/gview/blob/master/resources/images/gview_general_1.png?raw=true" alt="GView Overview Image" width="40%" />
+<img align="right" src="https://github.com/phac-nml/gview/blob/master/resources/images/GView/gview_general_1.png?raw=true" alt="GView Overview Image" width="40%" />
 
 GView is a Java package used to display and navigate bacterial genomes. GView is useful for producing high-quality genome maps for use in publications and websites, or as a visualization tool in a sequence annotation pipeline. Users can interact with the genome using a powerful pan-and-zoom interface, or GView can write static images of a genome to a file. GView can draw a genome using either circular or linear layouts.
 
