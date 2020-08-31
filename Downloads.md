@@ -1,5 +1,4 @@
-# Downloads
-## Version 1.7
+# Version 1.7
 Released on January 3, 2014
 
 **Executable**
