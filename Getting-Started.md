@@ -12,11 +12,15 @@ If GView fails to launch, you may not have Java installed. See the Installing Ja
 
 The GView software package comes as an executable JAR file with some example data files. Open GView by either double clicking on the gview.jar file or by running the following on the command line in the unzipped GView directory:
 
+<img src="https://github.com/phac-nml/gview/blob/master/resources/images/WebHome/gview-open-1_6.png?raw=true" alt="Launch GView Image" width="300px" align="right"/>
+
 ```
 java -jar gview.jar
 ```
 
 In both cases, you should be shown a GView window that appears as shown.
+
+
 
 # Selecting Files
 
