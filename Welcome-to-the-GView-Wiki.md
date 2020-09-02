@@ -1,4 +1,4 @@
-# GView Wiki
+# GView
 
 <img align="right" src="https://github.com/phac-nml/gview/blob/master/resources/images/GView/gview_general_1.png?raw=true" alt="GView Overview Image" width="40%" />
 
