@@ -25,7 +25,7 @@
 ### Style Sheets
 <a href="https://github.com/phac-nml/gview/wiki/GView-Style-Sheet">GSS</a>
 
-<a href=""></a>
+<a href="https://github.com/phac-nml/gview/wiki/GSS-Document-Selectors">GSS Document Selectors</a>
 
 ### API
 <a href=""></a>
