@@ -23,7 +23,7 @@
 <a href="https://github.com/phac-nml/gview/wiki/Style-Editor-Walkthrough">Style Editor Walkthrough</a>
 
 ### Style Sheets
-<a href=""></a>
+<a href="https://github.com/phac-nml/gview/wiki/GView-Style-Sheet">GSS</a>
 
 <a href=""></a>
 
