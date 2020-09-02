@@ -41,22 +41,22 @@ A full description of the selectors available and the properties that apply to a
 GSS property values are set differently depending on the type of the variable the property uses. The following sections describe how to set values for the different types of property variables.
 
 ## Overview
-| Variable         | Examples                                                       |   |   |   |
-|------------------|----------------------------------------------------------------|---|---|---|
-| color            | color("red"); color(128, 127, 126, 125);                       |   |   |   |
-| colors           | colors(color("red"),color("blue"));                            |   |   |   |
-| font             | font("SansSerif", "plain", 14);                                |   |   |   |
-| real or integer  | 5.0; -3;                                                       |   |   |   |
-| legend alignment | upper-left;                                                    |   |   |   |
-| shape            | shape("clockwise-arrow");                                      |   |   |   |
-| shape-effect     | shape-effect("outline");                                       |   |   |   |
-| text-extractor   | text-extractor(annotation("product"));                         |   |   |   |
-| boolean          | show-labels : "true";                                          |   |   |   |
-| feature-filter   | set1 : feature-filter("all");                                  |   |   |   |
-| plot-file        | plot-file("range", "range.csv");                               |   |   |   |
-| plot-calculator  | plot-calculator("gcContent");                                  |   |   |   |
-| continuous-map   | continuous-map(score(90,100), opacity);                        |   |   |   |
-| discrete-map     | discrete-map(cog('A','B'), colors(color("red"),color("blue")); |   |   |   |
+| Variable         | Examples                                                       |
+|------------------|----------------------------------------------------------------|
+| color            | color("red"); color(128, 127, 126, 125);                       |
+| colors           | colors(color("red"),color("blue"));                            |
+| font             | font("SansSerif", "plain", 14);                                |
+| real or integer  | 5.0; -3;                                                       |
+| legend alignment | upper-left;                                                    |
+| shape            | shape("clockwise-arrow");                                      |
+| shape-effect     | shape-effect("outline");                                       |
+| text-extractor   | text-extractor(annotation("product"));                         |
+| boolean          | show-labels : "true";                                          |
+| feature-filter   | set1 : feature-filter("all");                                  |
+| plot-file        | plot-file("range", "range.csv");                               |
+| plot-calculator  | plot-calculator("gcContent");                                  |
+| continuous-map   | continuous-map(score(90,100), opacity);                        |
+| discrete-map     | discrete-map(cog('A','B'), colors(color("red"),color("blue")); |
 
 ## Color
 Color is used to define a particular color. It can take on the value of predefined constant colors, or by providing the amount of red, green, blue and the opacity of the color. The amount of each color (red, green, blue, alpha) is set by providing each value a number from 0 to 255.
