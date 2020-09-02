@@ -26,4 +26,4 @@ You can select your Sequence Data, GView Style Sheet and GFF files by clicking t
 The GView Style Sheet and GFF files are optional. 
 
 Example data and styles are provided in their respective example folders in the GView download. Click Build Map to have GView build the map with the selected files.
-See the Interacting with GView and Style Editor documentation for more information on how to use the GView Viewer.
+See the Interacting with <a href="https://github.com/phac-nml/gview/wiki/Interacting-with-GView">GView</a> and <a href="https://github.com/phac-nml/gview/wiki/Style-Editor">Style Editor</a> documentation for more information on how to use the GView Viewer.
