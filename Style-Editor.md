@@ -1,4 +1,6 @@
 # Introduction
+<img src="https://github.com/phac-nml/gview/blob/master/resources/images/StyleEditor/se_1_7.png" width="50%" />
+
 ## What is the GView Style Editor?
 The GView Style Editor provides an intuitive, user-friendly graphical user interface for customizing genome maps. The style editor contains numerous options for quickly customizing the appearance of users’ genomic data without being overwhelmed by the complexity of GView’s Style Sheet (GSS) file format. Styling attributes such as colours or fonts for the various map elements can be adjusted in real time. Customized GSS files can be saved for later use or for application to other genome maps.
 
@@ -13,9 +15,15 @@ The style editor may be accessed by selecting Style >> Style Editor from GView's
 The style editor may be closed either by closing the window or by selecting File >> Exit from the style editor menu.
 
 ## Navigating the Style Editor
+<img src="https://github.com/phac-nml/gview/blob/master/resources/images/StyleEditor/se_selection_menu_1_7.png" width="50%"/>
+
 The style editor is navigated via the use of a tree structure. Nodes may be selected and expanded to reveal child nodes. When a node is selected, the corresponding styling elements will be displayed on the right side of the style editor for modification. Right clicking these tree nodes will reveal appropriate options for the node and allow users to add and remove tree nodes.
 
+<img src="https://github.com/phac-nml/gview/blob/master/resources/images/StyleEditor/se_multiple_selection_1_7.png" width="50%"/>
+
 It is possible for multiple nodes within the style editor to be selected by using either the Ctrl or Shift key and clicking the nodes. If the selection is composed of more than one tree node and the selection is homogeneous, then the styling elements on the right side of the style editor will be blank. Any changes to these individual blank styling elements will propagate the corresponding styling elements of all selected elements.
+
+<img src="https://github.com/phac-nml/gview/blob/master/resources/images/StyleEditor/se_selection_menu_1_7.png" width="50%"/>
 
 It is possible to use the Selection menu to facilitate easier multiple selection of tree nodes:
   - Select All ... is used to select all nodes of a given type.
@@ -42,12 +50,16 @@ A saved style may be loaded by pressing the Open Style button or by selecting Fi
 A style may be saved to file by pressing the Save Style button or by selecting File >> Save from the style editor menu. This will prompt the user to select what to name the *.gss file and where to save it.
 
 ## Switching Styles
+<img src="https://github.com/phac-nml/gview/blob/master/resources/images/StyleEditor/se_switching_styles_1_7.png" width="50%"/>
+
 There are two ways to switch the current style. From within the style editor, the current style may be selected from the Current Style drop-down combo box. The currently active style's name is displayed in the drop-down combo box. The current style may also be changed by selecting a style from the Styles sub menu in the Style menu in GView. The current style will have a mark beside it, denoting that it is currently active.
 
 ## Renaming Styles
 The current style may be renamed by selecting Style >> Rename Style from the style editor menu. Styles will also automatically be renamed when saved to reflect their new file name.
 
 # Global Style
+<img src="https://www.gview.ca/pub/GViewDocumentation/StyleEditor/se_global_1_7.png" width="50%"/>
+
 The global style panel contains style properties that effect the entire genome map, such as the background color of the genome map.
 
 |     Property     |                 Effect                 | Example / Valid Input |
@@ -56,6 +68,8 @@ The global style panel contains style properties that effect the entire genome m
 | Slot Spacing     | The amount of space between all slots. | Number >= 0           |
 
 ## Backbone Style
+<img src="https://github.com/phac-nml/gview/blob/master/resources/images/StyleEditor/se_backbone_1_7.png" width="50%"/>
+
 The backbone style panel contains style properties that effect the appearance of the backbone, such as the backbone thickness.
 
 |  Property |             Effect             | Example / Valid Input |
@@ -67,6 +81,8 @@ The backbone style panel contains style properties that effect the appearance of
 There are two legend components: the Legend Boxes and their Legend Texts. Legend Boxes represent the legend as a whole and determine where the legend will appear and what overall appearance it will have. Legend Texts represent the items that exist within the legend.
 
 ## Legend Box Style
+<img src="https://github.com/phac-nml/gview/blob/master/resources/images/StyleEditor/se_legend_box_1_7.png" width="50%"/>
+
 The legend box panel contains style properties that effect the appearance of the overall legend, such as its location on the map.
 
 |     Property     |                           Effect                           | Example / Valid Input |
@@ -76,6 +92,8 @@ The legend box panel contains style properties that effect the appearance of the
 | Alignment        | The position of the legend with regards to the genome map. | "Upper Right"         |
 
 ## Legend Text Style
+<img src="https://github.com/phac-nml/gview/blob/master/resources/images/StyleEditor/se_legend_text_1_7.png" width="50%"/>
+
 The legend text style panel contains style properties that effect the appearance of the individual legend items, such as the text color & size.
 
 |   Property   |                                              Effect                                              | Example / Valid Input |
@@ -89,6 +107,8 @@ The legend text style panel contains style properties that effect the appearance
 | Font Size    | The font size of the legend item's text. This overrides the parent legend style's font size.     | Integer >= 0          |
 
 ## Ruler Style
+<img src="https://github.com/phac-nml/gview/blob/master/resources/images/StyleEditor/se_ruler_1_7.png" width="50%"/>
+
 The ruler style panel contains style properties that effect the appearance of the ruler, such as the font size and style. The ruler appears both inside of the innermost slot and outside the outermost slot.
 
 |        Property        |                   Effect                   | Example / Valid Input |
@@ -108,6 +128,8 @@ The ruler style panel contains style properties that effect the appearance of th
 | Label Placement        | The placement of the ruler labels.         | "below"               |
 
 # Tooltip Style
+<img src="https://github.com/phac-nml/gview/blob/master/resources/images/StyleEditor/se_tooltip_1_7.png" width="50%"/>
+
 The tooltip style panel contains style properties that effect the appearance of the tooltip, such as the text and background colors. The tooltip is what appears when a feature on the map is moused over. The contents of tooltips is determined individually by the features, such as sets.
 
 |     Property     |                      Effect                     | Example / Valid Input |
@@ -120,6 +142,8 @@ The tooltip style panel contains style properties that effect the appearance of 
 | Font Size        | The font size of the tooltip text.              | Integer >= 0          |
 
 # Slots
+<img src="https://github.com/phac-nml/gview/blob/master/resources/images/StyleEditor/se_slot_1_7.png" width="50%"/>
+
 The slot style panel contains style properties that effect the appearance of the individual slots, such as the slot thickness. The individual slot style properties effect only the slot they correspond with.
 
 |  Property |                                  Effect                                 | Example / Valid Input |
@@ -151,6 +175,8 @@ Slots may be removed by right clicking them and selecting Remove Slot. If the re
 Slots may be moved by dragging and dropping the individual slot nodes and arranging them as appropriate.
 
 # Feature Sets
+<img src="https://github.com/phac-nml/gview/blob/master/resources/images/StyleEditor/se_set_1_7.png" width="50%"/>
+
 The set style panel contains style properties that effect the appearance of the individual sets, such as the set's color. The individual set style properties effect only the set they correspond to.
 
 |       Property       |                                                     Effect                                                    | Example / Valid Input |
@@ -174,6 +200,8 @@ Removing Feature Sets
 To remove a feature set, right click the feature set and select Remove Set from the menu.
 
 # Label Style
+<img src="https://github.com/phac-nml/gview/blob/master/resources/images/StyleEditor/se_labels_1_7.png" width="50%"/>
+
 The label style panel contains style properties that effect the appearance of the labels of the features the label style panel corresponds with. The individual label style panels effect only the labels they correspond with.
 
 |     Property     |                                       Effect                                      | Example / Valid Input |
@@ -188,6 +216,8 @@ The label style panel contains style properties that effect the appearance of th
 | Font Size        | The font size of the label text.                                                  | Integer >= 0          |
 
 # Plots
+<img src="https://github.com/phac-nml/gview/blob/master/resources/images/StyleEditor/se_plot_1_7.png" width="50%"/>
+
 The plot style panel contains style properties that effect the appearance of a given plot. A plot may be either a GC content plot, GC skew plot or either a data range or point plot. A plot may only exist in a slot that contains no feature sets or other plots. Feature sets may not be added to slots that already contain plots.
 
 |   Property  |                                                                                  Effect                                                                                 |   Example / Valid Input   |
@@ -212,6 +242,8 @@ Removing Plots
 A plot may be removed by right clicking the plot node from the tree and selecting Remove Plot.
 
 # Property Mappers
+<img src="https://github.com/phac-nml/gview/blob/master/resources/images/StyleEditor/se_property_mapper_1_7.png" width="50%"/>
+
 The property mapper panel contains mappings of feature properties to styles.
 
 |   Property   | Mapping |
@@ -242,6 +274,8 @@ Removing a Property Mapping
 Property mappings may be removed by selecting the property mapping to remove and pressing the Remove button.
 
 ## Legend Linking
+<img src="https://github.com/phac-nml/gview/blob/master/resources/images/StyleEditor/se_linking_1_7.png" width="50%"/>
+
 A legend link is responsible for connecting a single legend text with one or more sets. A link is responsible for ensuring an changes made through the style editor to the swatch color of legend text or color of a set will propagate to all items it is linked with. If a linked legend text's swatch color is changed through the style editor, then all linked sets will have their set color updated automatically to match the changed color. If a linked set's set color is changed through the style editor, then the single linked legend text's swatch color and the linked sets' color will be updated automatically to match the changed color.
 
 Creating a Link
