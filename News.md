@@ -1,6 +1,6 @@
 # September 3, 2020
 
-GView has a new home. We've migrated the previous documentation on <https://gview.ca> over to GitHub <https://github.com/phac-nml/gview-wiki/wiki/>.
+GView has a new home. We've migrated the previous documentation on <https://gview.ca> over to GitHub <https://github.com/phac-nml/gview-wiki/wiki/>. We have also removed support and references to [Java Web Start](https://en.wikipedia.org/wiki/Java_Web_Start) as this technology has been deprecated for a while and is now removed from the latest Java (Java 11). You can still download the executable JAR file from the [Downloads](https://github.com/phac-nml/gview-wiki/wiki/Downloads) page.
 
 # May 23, 2014
 Eric Enns has nicely packaged up GView for ArchLinux https://aur.archlinux.org/packages/gview/ and created a Ubuntu/Debian package.
