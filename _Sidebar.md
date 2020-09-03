@@ -36,9 +36,7 @@
 
 <a href="https://github.com/phac-nml/gview/wiki/GView-API-Examples">GView API Examples</a>
 
-<a href="https://github.com/phac-nml/gview/tree/master/resources/api/1.6">Java 1.6</a>
-
-<a href="https://github.com/phac-nml/gview/tree/master/resources/api/1.7">Java 1.7</a>
+<a href="https://phac-nml.github.io/gview-wiki/">API Java Docs</a>
 
 <a href="https://github.com/phac-nml/gview/tree/master/resources/downloads/previous_versions">Previous Versions</a>
 
