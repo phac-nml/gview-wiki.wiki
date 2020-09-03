@@ -10,7 +10,7 @@ In addition to the GView software package, a web server, [GView Server](https://
 
 It is possible for developers to integrate GView in a Java application, allowing developers to create and render genomic maps within external applications. Users interacting with GView from within another application will have the same user interaction abilities as the GView stand-alone application. Visit GView API for more information.
 
-To install GView, please download the Java JAR file from the [Downloads](https://github.com/phac-nml/gview-wiki/wiki/Downloads) page.
+To install GView, please download and execute the Java JAR file from the [Downloads](https://github.com/phac-nml/gview-wiki/wiki/Downloads) page.
 
 ## Latest Release
 GView 1.7, released on January 3, 2014.
