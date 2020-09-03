@@ -20,11 +20,11 @@ Accessing the command line is different for different operating systems:
 
 | Windows Vista and 7      | Click Start Type cmd and press enter                 |
 |--------------------------|------------------------------------------------------|
-| Windows NT, 2000, and XP | Click Start                                          |
-|                          | Click Run                                            |
-|                          | Type cmd and press enter                             |
-| Mac OS X                 | Open Finder                                          |
-|                          | Open Utilities                                       |
-|                          | Double-click Terminal                                |
-| Linux                    | Open Terminal                                        |
+| Windows NT, 2000, and XP | 1. Click Start                                          |
+|                          | 2. Click Run                                            |
+|                          | 3. Type cmd and press enter                             |
+| Mac OS X                 | 1. Open Finder                                          |
+|                          | 2. Open Utilities                                       |
+|                          | 3. Double-click Terminal                                |
+| Linux                    | 1. Open Terminal                                        |
 
