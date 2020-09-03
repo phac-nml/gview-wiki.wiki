@@ -1,7 +1,7 @@
 ## Example 1
 This example shows how to render a Genbank file and how to display the result in an interactive frame (using Piccolo 2D). For more information on how to read in sequences, see the BioJava Cookbook.
 
-```
+```java
 public class apiexample1
 {
    private static MapStyle buildStyle(){ } // code not shown
