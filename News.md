@@ -1,3 +1,7 @@
+# September 3, 2020
+
+GView has a new home. We've migrated the previous documentation on <https://gview.ca> over to GitHub <https://github.com/phac-nml/gview-wiki/wiki/>.
+
 # May 23, 2014
 Eric Enns has nicely packaged up GView for ArchLinux https://aur.archlinux.org/packages/gview/ and created a Ubuntu/Debian package.
 Please see the Download page for more info.
