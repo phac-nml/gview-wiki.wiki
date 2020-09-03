@@ -10,5 +10,5 @@ GView is a complete program that can be executed on any computer with Java insta
 GView can also be executed in a non-interactive mode that will create and save a single image of the genome map based on the parameters used on the command line. This mode is provided so that GView can be easily used by scripts.
 
 ## GView API
-The GView API allows interaction with GView through another Java application. This can be used to integrate the GView viewer into other applications for viewing genomes. More documentation and examples can be found <a href="https://github.com/phac-nml/gview/tree/master/resources/api">here</a>.
+The GView API allows interaction with GView through another Java application. This can be used to integrate the GView viewer into other applications for viewing genomes. More documentation and examples can be found <a href="https://phac-nml.github.io/gview-wiki/">here</a>.
 
