@@ -42,12 +42,10 @@
 
 <a href="https://github.com/phac-nml/gview/tree/master/resources/downloads/previous_versions">Previous Versions</a>
 
-<a href="https://github.com/phac-nml/gview-wiki/wiki/Java-Installation">Java Installation</a>
-
 ### Other
 <a href="https://github.com/phac-nml/gview/wiki/CGView-XML">CGView XML</a>
 
-<a href=""></a>
+<a href="https://github.com/phac-nml/gview-wiki/wiki/Java-Installation">Java Installation</a>
 
 
 
