@@ -19,7 +19,7 @@ GView style information is stored and accessed through the MapStyle object. MapS
 
 GlobalStyle defines all styling information that has global effects on the GView map. This includes background colors, initial size of the map, or how to display the ruler.
 
-```
+```java
 MapStyle mapStyle = new MapStyle();
 
 // Extract associated GlobalStyle from newly created MapStyle object
@@ -62,7 +62,7 @@ DataStyle is used to define styling information that relates to the genome data.
 
 The DataStyle object provides the ability to create SlotStyle objects for different slots. The SlotStyleobject is used to define the thickness and colors for items in the slots.
 
-```
+```java
 // Assumes mapStyle created as above
 
 // Extract data style from map style
@@ -93,7 +93,7 @@ Each slot on the map can contain sets of Features each of which has its own styl
 
 FeatureHolderStylesare hierarchical in that each holder style can contain subsets of features, each with its own style.Styles inherit properties from their parents, but can also be modified individually and override parent properties.
 
-```
+```java
 // Assumes SlotStyles were created as above
 
 // Creates a feature holder style in the first upper slot containing all the positive stranded features
@@ -135,7 +135,7 @@ GView uses the BioJava Sequence object to store and retrieve information about g
 
 If a BioJava Sequence object is already created, then you can create the corresponding GenomeData object using GenomeDataFactory.createGenomeData(Sequence sequence) as follows:
 
-```
+```java
 Sequence sequence;
 GenomeData data = GenomeDataFactory.createGenomeData(sequence);
 ```
@@ -145,7 +145,8 @@ If the BioJava Sequence object is not already built, then you must build it your
 In addition to sequences with associated symbols, GView provides an implementation of SymbolList called BlankSymbolList which can be used to create sequences with a length and features, but no symbol information.
 
 An example of how to use BlankSymbolList to create a GenomeDataobject with sequence length 95, and some Features on the sequence is as follows:
-```
+
+```java
 GenomeData data = null;
 
 // Create a blank symbol list with a length of 110
@@ -223,7 +224,7 @@ GViewFileReader will attempt to automatically detect the format of the file bein
 
 An example of extracting a GenomeDatainstance from a genbank file is as follows:
 
-```
+```java
 try
 {
    GViewFileData fileData = GViewFileReader.read("example_data/NC_007622.gbk");
@@ -242,7 +243,7 @@ catch (GViewDataParseException e)
 
 An example of extracting a GenomeData and MapStyle instance from a CGViewxml file is as follows:
 
-```
+```java
 try
 {
    GViewFileData fileData = GViewFileReader.read("example_data/roseobacter_denitrificans.xml");
@@ -263,7 +264,7 @@ catch (IOException e)
 
 The layout of the map can be one of circular or linear.It is defined by the LayoutFactory object, of which there are two pre-built implementations: LayoutFactoryLinear and LayoutFactoryCircular. Creating a new layout is as simple as instantiating which factory to use.
 
-```
+```java
 LayoutFactory layoutFactory;
 
 layoutFactory = new LayoutFactoryLinear();
@@ -276,7 +277,7 @@ The layout can be set on the map itself by using GViewMap.setLayout(LayoutFactor
 ## Creating The Map
 The GViewMap can be created using a GViewMapFactory. It requires a GenomeData, MapStyle, and LayoutFactoryto be created and will build up the map from the information stored in these objects.
 
-```
+```java
 // creates the 3 components necessary to build the map
 GenomeData data = buildData();
 MapStyle style = buildStyle();
@@ -290,7 +291,8 @@ GViewMap gViewMap = GViewMapFactory.createMap(data, style, layoutFactory);
 GView supports exporting the rendered map in different image formats.This is done using an ImageWriter. A specific instance of ImageWriter is created using the ImageWriterFactory, which allows you to build writers specific to different file formats.
 
 For example, exporting a map to PNG or SVG would involve:
-```
+
+```java
 GViewMap gviewMap = buildGViewMap(); // builds the gview map
 
 // Builds an ImageWriter used to write the map to a file using different formats
