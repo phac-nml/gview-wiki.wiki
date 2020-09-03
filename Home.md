@@ -23,6 +23,5 @@ Features:
 - API for integrating GView with Java applications
 
 ## Citing GView
-```
-Petkau A, Stuart-Edwards M, Stothard P, and Van Domselaar G. Interactive microbial genome visualization with GView. Bioinformatics 2010 26: 3125-3126.
-```
+
+> Petkau A, Stuart-Edwards M, Stothard P, and Van Domselaar G. Interactive microbial genome visualization with GView. Bioinformatics 2010 26: 3125-3126.  doi: [10.1093/bioinformatics/btq588](https://doi.org/10.1093/bioinformatics/btq588).
