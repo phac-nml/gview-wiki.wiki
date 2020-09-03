@@ -43,7 +43,7 @@
 <a href="https://github.com/phac-nml/gview/tree/master/resources/downloads/previous_versions">Previous Versions</a>
 
 ### Other
-<a href=""></a>
+<a href="https://github.com/phac-nml/gview/wiki/CGView-XML">CGView XML</a>
 
 <a href=""></a>
 
