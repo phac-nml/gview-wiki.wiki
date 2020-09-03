@@ -1,1 +1,1 @@
-Contact: Aaron Petkau, Eric Marinier, Matthew Stuart-Edwards at gview@phac-aspc.gc.ca
+Contact: Aaron Petkau, Eric Marinier, Matthew Stuart-Edwards at BioInfo-Support@phac-aspc.gc.ca
