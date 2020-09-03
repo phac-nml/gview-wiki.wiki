@@ -325,4 +325,4 @@ java -cp gview.jar:. apitutorial1
 ```
 
 ## More Examples
-More examples of the GView API can be found on the GView API Examples page or within the gview/examples directory of GView.
+More examples of the GView API can be found on the [GView API Examples](https://github.com/phac-nml/gview-wiki/wiki/GView-API-Examples) page or within the gview/examples directory of GView.
