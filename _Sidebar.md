@@ -3,6 +3,8 @@
 
 <a href="https://server.gview.ca/">**GView Server**</a>
 
+<a href="https://github.com/phac-nml/gview/wiki/Image-Gallery">**Image Gallery**</a>
+
 <a href="https://github.com/phac-nml/gview/wiki/Getting-Started">**Getting Started**</a>
 
 <a href="https://github.com/phac-nml/gview/wiki/Downloads">**Downloads**</a>
