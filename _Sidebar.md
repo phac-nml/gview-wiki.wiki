@@ -11,6 +11,8 @@
 
 <a href="https://github.com/phac-nml/gview/wiki/News/">**News**</a>
 
+<a href="https://github.com/phac-nml/gview/wiki/Contact">**Contact**</a>
+
 ## Documentation
 ### Working With GView
 <a href="https://github.com/phac-nml/gview/wiki/Working-With-GView">Creating a Map</a>
