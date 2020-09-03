@@ -2,7 +2,7 @@
 
 To get started see the <a href="https://github.com/phac-nml/gview/wiki/Downloads">Download</a> section to download the GView binaries or source code and follow the below instructions.
 
-If GView fails to launch, you may not have Java installed. See the Installing Java section for instructions on how to test if Java is installed.
+If GView fails to launch, you may not have Java installed. See the [Installing Java](https://github.com/phac-nml/gview-wiki/wiki/Java-Installation) section for instructions on how to test if Java is installed.
 
 # Opening GView
 
